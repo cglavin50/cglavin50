@@ -1,7 +1,8 @@
 ## Hi there 👋
 
-I'm Cooper, a fullstack dev who loves working on new tech and solving real-world problems - check out my site [here](https://cglavin50.github.io/portfolio/).
+I'm Cooper, a fullstack dev with professional experience in Typescript, Go, Python, and .NET. 
+I've also worked as a DevOps engineer, utilizing Terraform, OpenTofu, and AWS CDK to configure and manage systems.
 
-My tech stack includes Terraform, Typescript, Python, and .NET. Outside of work, I'm frequently starting new projects or experimenting with my [raspberry pi homelab](https://github.com/cglavin50/homelab).
+Most of my time outside of work is spent tinkering on my [kubernetes homelab](https://github.com/cglavin50/homelab), as well as the countless unfinished projects on this account.
 
-I'm always looking for new projects to grow as a developer - please reach out at [cooperglavin@gmail.com](mailto:cooperglavin@gmail.com) 📫
+Curious in working together? Please reach out at [cooperglavin@gmail.com](mailto:cooperglavin@gmail.com) 📫
